@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ragdoll & Scottish Fold Cats</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: Georgia, serif;
+      background: #fffaf5;
+      color: #493b35;
+    }
+    header {
+      text-align: center;
+      padding: 55px 20px;
+      background: #eadbd0;
+    }
+    header h1 { font-size: clamp(2rem, 6vw, 3.5rem); margin: 0 0 12px; }
+    header p { font-size: 1.1rem; }
+    nav { text-align: center; padding: 18px; background: #f5ebe4; }
+    nav a { color: #684d40; margin: 0 12px; text-decoration: none; }
+    main { max-width: 1100px; margin: auto; padding: 30px 20px; }
+    h2 { text-align: center; margin-top: 35px; }
+    .intro { text-align: center; line-height: 1.7; }
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+      gap: 22px;
+      margin-top: 28px;
+    }
+    .card {
+      background: white;
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: 0 3px 12px #493b3512;
+    }
+    .card img { width: 100%; aspect-ratio: 4/3; object-fit: cover; display: block; }
+    .caption { padding: 15px; line-height: 1.5; }
+    .caption h3 { margin: 0 0 8px; }
+    .video-note { text-align: center; line-height: 1.7; }
+    footer { text-align: center; padding: 28px; background: #eadbd0; margin-top: 35px; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>🐾 Ragdoll & Scottish Fold 🐾</h1>
+    <p>A little corner of the internet devoted to my cats</p>
+  </header>
+
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#gallery">Photo Gallery</a>
+    <a href="#videos">Videos</a>
+  </nav>
+
+  <main id="home">
+    <p class="intro">
+      Welcome! This is where I share photos, videos and little
+      moments from life with my cats. Each picture has a story to tell.
+    </p>
+
+    <section id="gallery">
+      <h2>📷 The Photo Gallery</h2>
+      <p class="intro">My favourite photographs and memories.</p>
+      <div class="gallery">
+        <article class="card">
+          <img src="https://placehold.co/600x450/eadbd0/493b35?text=Add+your+cat+photo"
+               alt="Placeholder for a cat photograph">
+          <div class="caption">
+            <h3>A little introduction</h3>
+            <p>Replace this picture and caption with one of your own favourite cat photos.</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://placehold.co/600x450/e2d6e8/493b35?text=Add+your+cat+photo"
+               alt="Placeholder for a cat photograph">
+          <div class="caption">
+            <h3>Taking it easy</h3>
+            <p>A cosy afternoon, a comfortable spot and absolutely no plans.</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://placehold.co/600x450/d9e5df/493b35?text=Add+your+cat+photo"
+               alt="Placeholder for a cat photograph">
+          <div class="caption">
+            <h3>Little adventures</h3>
+            <p>A place to remember all the funny things my cats get up to.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="videos">
+      <h2>🎬 Cat Videos</h2>
+      <p class="video-note">
+        Favourite moments on film will go here.<br>
+        Video links can be added here when the site is ready.
+      </p>
+    </section>
+  </main>
+
+  <footer>
+    Made with love and a little bit of cat hair 🐾
+  </footer>
+</body>
+</html>
